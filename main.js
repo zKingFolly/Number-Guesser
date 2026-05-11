@@ -8,6 +8,10 @@ let randomNum = Math.floor(Math.random() * (max - min + 1)) + min;
 console.log(randomNum);
 enter.onclick = () => {
   let value = numInput.value;
+  if (!value) {
+    h1.textContent = "Please enter a number";
+    return;
+  }
   if (value == randomNum) {
     randomNum = Math.floor(Math.random() * (max - min + 1)) + min;
     console.log(randomNum);
