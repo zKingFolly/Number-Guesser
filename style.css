@@ -9,44 +9,45 @@ body {
   font-family: Arial, sans-serif;
   background: #0f2a56;
   color: #eef6ff;
-  padding: 24px;
 }
 
 header {
-  font-size: 36px;
-  font-weight: bold;
+  font-size: 40px;
+  font-weight: bolder;
   margin-bottom: 16px;
   letter-spacing: 1.2px;
 }
 
 .container {
-  width: 520px;
+  width: 540px;
   max-width: 100%;
-  padding: 36px 32px;
+  padding: 48px 40px;
+  min-height: 520px;
   background: #113667;
   border-radius: 20px;
   text-align: center;
-  margin: 15px auto;
+  justify-self: center;
+  margin-top: 40px;
 }
 
 .subtitle {
-  margin-bottom: 28px;
+  margin-bottom: 32px;
   color: #dfe9ff;
+  font-size: 18px;
   line-height: 1.6;
 }
 
 .input-group {
   display: flex;
   flex-direction: column;
-  gap: 30px;
+  gap: 32px;
   align-items: center;
-  margin-bottom: 24px;
 }
 
 input {
   width: 100%;
-  padding: 16px 18px;
-  font-size: 16px;
+  padding: 18px 20px;
+  font-size: 20px;
   border: 1px solid #4aa3ff;
   border-radius: 14px;
   background: #163b6d;
@@ -62,9 +63,9 @@ input:focus {
 
 button {
   width: 100%;
-  padding: 16px 28px;
-  font-size: 16px;
-  font-weight: 700;
+  padding: 18px 30px;
+  font-size: 20px;
+  font-weight: 600;
   color: #eef6ff;
   background: #4aa3ff;
   border: none;
@@ -77,9 +78,8 @@ button:hover {
 }
 
 #h1 {
-  height: 24px;
-  font-size: 24px;
+  font-size: 30px;
   font-weight: 600;
   color: #9ecfff;
-  margin-top: 16px;
+  margin-top: 30px;
 }
